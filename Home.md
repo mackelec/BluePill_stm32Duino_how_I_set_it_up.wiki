@@ -10,4 +10,4 @@ The "BluePill" stm32F103C8 is a low cost (~USD 2.50), high performance 32 bit mo
 
 ###  Background
 
-This wiki was assembled to help speed up the access to using the Blue Pill.  I am far from being an expert, you'll find those at www.stm32duino.com and www.mcu.selfip.com .  Most material, references and images are sourced these forums.
+This wiki was assembled to help speed up the access to using the Blue Pill.  I am far from being an expert, you'll find those at www.stm32duino.com and https://mcu.selfip.com .  Most material, references and images are sourced these forums.
